@@ -95,6 +95,7 @@ const NavBar = ({ setCategory }) => {
               {cartItems.length > 0 ? (
                 cartItems.map((item) => (
                   <div key={item.id}>
+                    <img src={item.image} width="50px" height="50px" />
                     <h5 className="fw-bolder">{item.pName}</h5>
                     <h6 className="text-primary fw-bold">${item.price}</h6>
 

@@ -5,6 +5,7 @@ const ProductsList = ({ products = [] }) => {
     const cartItem = {
       pName: product.title,
       price: product.price,
+      image: product.image,
     };
     try {
       await axios.post("http://localhost:8080/cart/add", cartItem);
